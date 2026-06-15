@@ -1,0 +1,17 @@
+# 文档格式转换工具 - 依赖清单
+# 安装命令: pip install -r requirements.txt
+
+# GUI 主题库 (基于 tkinter 的现代化主题)
+ttkbootstrap>=1.10.0
+
+# Word 转 PDF (调用 MS Word COM 自动化，需安装 MS Word)
+docx2pdf>=0.1.8
+
+# PDF 转 Word (纯 Python 实现，无需额外软件)
+pdf2docx>=0.5.8
+
+# Word 文档读取 (用于获取文件信息)
+python-docx>=1.1.0
+
+# PDF 文件读取 (用于获取文件信息)
+PyPDF2>=3.0.0
